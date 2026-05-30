@@ -320,6 +320,112 @@
       }
     }
   }
+
+  .testimonial__wrapper {
+    padding: 85px 0 80px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    @media (width <= calc(1200 / 16 * 1rem)) {
+      width: calc(327 / 16 * 1rem);
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .testimonial__content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+      font-size: var(--fs-36);
+      font-weight: 700;
+      /*margin-bottom: 40px;* space between content and bio*/
+
+      @media (width <= calc(1200 / 16 * 1rem)) {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        font-size: var(--fs-24);
+      }
+    }
+
+    .testimonial__bio {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: var(--fs-24);
+
+      @media (width <= calc(1200 / 16 * 1rem)) {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        font-size: 20px;
+      }
+    }
+  }
+
+  .fullwidth__cta {
+    background: #3b384a;
+    background: linear-gradient(
+      100deg,
+      rgba(59, 56, 74, 1) 0%,
+      rgba(73, 91, 207, 1) 50%,
+      rgba(0, 211, 212, 1) 100%
+    );
+    color: var(--c-white);
+    padding: 78px 0 82px 0;
+
+    .fullwidth__cta__wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+
+      @media (width <= calc(1200 / 16 * 1rem)) {
+      width: calc(327 / 16 * 1rem);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .h2 {
+      @media (width <= calc(1200 / 16 * 1rem)) {
+        font-size: var(--fs-36);
+      }
+    }
+
+
+    .fullwidth__cta__wrapper p {
+      font-size: var(--fs-28);
+      margin-bottom: 20px;
+      }
+
+      .p {
+        @media (width <= calc(1200 / 16 * 1rem)) {
+        font-size: var(--fs-24);
+        margin-bottom: 20px;
+        }
+      }
+    
+
+    .cta__btn {
+      padding: 12px 16px;
+      border-radius: 24px;
+      text-transform: uppercase;
+      font-size: 1.125rem;
+      font-weight: 700;
+      font-family: "Source Sans 3", Arial, Helvetica, sans-serif;
+      letter-spacing: 0.05em;
+      line-height: 1;
+      border: none;
+    }
+  }
 }
 
 @layer utility {
